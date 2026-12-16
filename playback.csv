@@ -1,0 +1,10 @@
+minute_utc,device,attempts,failures
+18:00,TV,100,1
+18:00,Mobile,200,2
+18:01,TV,100,8
+18:01,Mobile,200,2
+18:02,TV,100,12
+18:02,Mobile,200,1
+18:03,TV,100,2
+18:03,Mobile,200,2
+18:04,TV,0,0

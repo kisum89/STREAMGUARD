@@ -1,0 +1,11 @@
+StreamGuard | simulated data | alert at 5% or higher
+18:00 UTC  Mobile     1.00%  OK
+18:00 UTC  TV         1.00%  OK
+18:01 UTC  Mobile     1.00%  OK
+18:01 UTC  TV         8.00%  ALERT
+18:02 UTC  Mobile     0.50%  OK
+18:02 UTC  TV        12.00%  ALERT
+18:03 UTC  Mobile     1.00%  OK
+18:03 UTC  TV         2.00%  OK
+18:04 UTC  TV           N/A  NO DATA
+Alerts: 2
